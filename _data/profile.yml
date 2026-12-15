@@ -83,11 +83,11 @@ review_activities:
   date: 2026
 - name: "Elsevier - Next Bioengineering (Journal)"
   date: 2026
-- name: "Augmented Humans International Conference (AHs)"
+- name: "ACM Augmented Humans International Conference (AHs)"
   date: 2026
 - name: "Taylor & Francis - Disability and Rehabilitation: Assistive Technology (Journal)"
   date: 2025, 2026
-- name: "IFIP TC13 International Conference on Human-Computer Interaction (INTERACT)"
+- name: "Springer - IFIP TC13 International Conference on Human-Computer Interaction (INTERACT)"
   date: 2025
 #- name: "ACM The Annual Symposium on Computer-Human Interaction in Play (CHI PLAY) — 🏆 Special Recognition for Outstanding Reviews"
 - name: "ACM The Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)"
