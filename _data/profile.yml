@@ -68,26 +68,26 @@ awards:
 
 
 review_activities:
-- name: "Taylor & Francis - International Journal of Human-Computer Interaction (Journal)"
-  date: 2026
 #- name: "ACM International Conference on Human Factors in Computing Systems (CHI) — 🏆 Special Recognition for Outstanding Review"
 - name: "ACM International Conference on Human Factors in Computing Systems (CHI)"
   date: 2026, 2027
-- name: "MDPI - Sensors (Journal)"
+- name: "International Journal of Human-Computer Interaction (Taylor & Francis Journal)"
   date: 2026
-- name: "Springer Nature - Discover Artificial Intelligence (Journal)"
+- name: "Sensors (MDPI Journal)"
   date: 2026
-- name: "Springer Nature - Journal of NeuroEngineering and Rehabilitation (Journal)"
+- name: "Discover Artificial Intelligence (Springer Nature Journal)"
   date: 2026
-- name: "ACM Transactions on Computing for Healthcare (Journal)"
+- name: "Journal of NeuroEngineering and Rehabilitation (Springer Nature Journal)"
   date: 2026
-- name: "Elsevier - Next Bioengineering (Journal)"
+- name: "ACM Transactions on Computing for Healthcare (ACM Journal)"
+  date: 2026
+- name: "Next Bioengineering (Elsevier Journal)"
   date: 2026
 - name: "ACM Augmented Humans International Conference (AHs)"
   date: 2026
-- name: "Taylor & Francis - Disability and Rehabilitation: Assistive Technology (Journal)"
+- name: "Disability and Rehabilitation: Assistive Technology (Taylor & Francis Journal)"
   date: 2025, 2026
-- name: "Springer - IFIP TC13 International Conference on Human-Computer Interaction (INTERACT)"
+- name: "IFIP TC13 International Conference on Human-Computer Interaction (Springer INTERACT)"
   date: 2025
 #- name: "ACM The Annual Symposium on Computer-Human Interaction in Play (CHI PLAY) — 🏆 Special Recognition for Outstanding Reviews"
 - name: "ACM The Annual Symposium on Computer-Human Interaction in Play (CHI PLAY)"
